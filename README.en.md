@@ -2,7 +2,7 @@
 
 # Appearance Restore
 
-Current version: **1.1.2**
+**Current version: 1.1.2**
 
 [Русский](README.md)
 
