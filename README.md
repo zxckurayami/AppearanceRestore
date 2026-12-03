@@ -4,6 +4,8 @@
 
 Актуальная версия: **1.1.2**
 
+[English](README.en.md)
+
 Appearance Restore — помощник для восстановления оформления Visual Studio Code
 после обновления редактора или плагинов. Подключает **уже установленные** Vibrancy
 Continued, Smooth UI, Doki Theme, Custom CSS and JS и, по отдельному выбору,
@@ -216,31 +218,3 @@ npm run package
 
 [MIT](LICENSE). Автор: [zxckurayami](https://github.com/zxckurayami).
 Права на сторонние темы, расширения и изображения принадлежат их владельцам.
-
-## English
-
-Appearance Restore is a local VS Code appearance-restoration helper, not a
-standalone theme. Install it from the [Marketplace](https://marketplace.visualstudio.com/items?itemName=zxckurayami.appearance-restore)
-or download a VSIX from [GitHub Releases](https://github.com/zxckurayami/AppearanceRestore/releases).
-Supported appearance extensions must already be installed and configured.
-
-Run **Appearance Restore: Restore Appearance**, select installed components and
-confirm. Dismiss third-party restart notices until every step finishes. Doki's
-standard restoration runs in the background, so acknowledge that step only after
-it succeeds. A configured local Doki sticker is instead connected offline through
-Custom CSS automatically. Select Smooth UI to repair its current CSS/JS imports.
-Then save your work, close every editor window and reopen VS Code.
-
-The helper detects editor/extension version changes, offers restoration and
-backs up critical editor files first. No automatic patching, shell commands,
-telemetry, extension installation or forced restarts. Fix Checksums is opt-in.
-Third-party compatibility and visual results cannot be guaranteed. For an
-interrupted operation, close all editor windows before removing only the helper's
-`restore.lock`; keep its backups. Never copy old editor files over a new version.
-User CSS imports can change only after confirmation, with their previous values
-saved in the backup manifest. Original image and Smooth UI files are unchanged.
-
-After moving from the former local publisher to the Marketplace version, select
-Doki Theme to regenerate a custom sticker from `doki.sticker.path`, or Smooth UI
-to repair its generated imports. The old storage may already be deleted. Only
-known generated paths in the same profile are replaced; unrelated imports stay.
